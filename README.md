@@ -1,64 +1,50 @@
-\# ¡Hola! Soy Alan Martínez 👋
+# Alan Martínez | Portafolio de Desarrollo de Software
 
+¡Hola! Soy Alan Martínez, desarrollador de software en formación, interesado en el desarrollo web, aplicaciones móviles, inteligencia artificial y tecnologías de la información.
 
+Este portafolio reúne proyectos académicos y personales en los que he trabajado, mostrando tecnologías utilizadas, funcionalidades, documentación y evidencias de desarrollo.
 
-\### Portafolio profesional de desarrollo de software
+## Tecnologías
 
+- **Lenguajes:** JavaScript, Python, Dart, HTML y CSS.
+- **Desarrollo web:** React, Vue.js y Node.js.
+- **Desarrollo móvil:** Flutter.
+- **Servicios:** AWS Amplify.
+- **Bases de datos:** MongoDB.
+- **Herramientas:** Git, GitHub y Visual Studio Code.
 
+## Proyectos destacados
 
-Soy estudiante interesado en el desarrollo de software, inteligencia artificial, procesamiento de imágenes y análisis de datos.
+### 1. Biblioteca Nova
+Aplicación web de biblioteca con frontend y backend, autenticación de usuarios, búsqueda y gestión de favoritos.
 
+Repositorio: https://github.com/Alan2001-Mtz/biblioteca_nova
 
+### 2. NBA App
+Proyecto de aplicación móvil desarrollado con Flutter y Dart.
 
-\## Tecnologías y herramientas
+Repositorio: https://github.com/Alan2001-Mtz/nba
 
+### 3. Amplify
+Aplicación desarrollada con React e integración de servicios de autenticación de AWS Amplify.
 
+Repositorio: https://github.com/Alan2001-Mtz/Amplify
 
-\- \*\*Programación:\*\* Python, SQL.
+### 4. Contador
+Proyecto desarrollado con Vue.js y CSS, acompañado de material de trabajo relacionado con procesamiento de lenguaje natural.
 
-\- \*\*Análisis de datos:\*\* Pandas, NumPy, Matplotlib.
+Repositorio: https://github.com/Alan2001-Mtz/Contador
 
-\- \*\*Visión artificial:\*\* OpenCV.
+### 5. Peliculas
+Proyecto de desarrollo relacionado con películas, actualmente pendiente de documentación y recuperación de su contenido.
 
-\- \*\*Bases de datos:\*\* PostgreSQL.
+Repositorio: https://github.com/Alan2001-Mtz/Peliculas
 
-\- \*\*Sistemas operativos:\*\* Debian Linux y Rocky Linux.
+## Objetivo profesional
 
-\- \*\*Control de versiones:\*\* Git y GitHub.
+Continuar desarrollando soluciones de software, fortalecer mis habilidades técnicas y participar en proyectos donde pueda aplicar mis conocimientos de programación, análisis y desarrollo de aplicaciones.
 
+## Contacto
 
-
-\## Proyectos
-
-
-
-1\. Procesamiento digital de imágenes con OpenCV.
-
-2\. Análisis y extracción de datos con Python.
-
-3\. Seguridad y administración de servidores Linux.
-
-4\. Análisis de datos geoespaciales.
-
-5\. Aplicación móvil con inteligencia artificial.
-
-
-
-\## Contacto
-
-
-
-\- GitHub: https://github.com/Alan2001-Mtz
-
-\- Correo: alanm050104@gmail.com
-
-\- Ubicación: Oaxaca, México
-
-
-
-\---
-
-
-
-\*Desarrollando habilidades y soluciones mediante la tecnología.\*
-
+- GitHub: https://github.com/Alan2001-Mtz
+- Ubicación: Oaxaca, México
